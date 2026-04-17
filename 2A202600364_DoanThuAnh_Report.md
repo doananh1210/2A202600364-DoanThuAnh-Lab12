@@ -5,18 +5,6 @@
 > **Date:** 17/04/2026
 
 ---
-
-##  Submission Requirements
-
-Submit a **GitHub repository** containing:
-
-### 1. Mission Answers (40 points)
-
-Create a file `MISSION_ANSWERS.md` with your answers to all exercises:
-
-```markdown
-# Day 12 Lab - Mission Answers
-
 ## Part 1: Localhost vs Production
 
 ### Exercise 1.1: Anti-patterns found
